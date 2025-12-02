@@ -1,0 +1,6 @@
+matplotlib 
+flask 
+tensorflow-hub 
+opencv-python 
+numpy
+dotenv
